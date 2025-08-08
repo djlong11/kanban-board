@@ -9,6 +9,16 @@
   box-shadow: .5px 1px 1px black;
 }
 
+.item:hover {
+  transform: translateY(-1px);
+  cursor: grab;
+}
+
+.item:active {
+  transform: translateY(0);
+  cursor: grabbing;
+}
+
 .close {
   color: lightgray;
   background-color: transparent;
@@ -17,4 +27,9 @@
   padding: 2px 6px;
   border-radius: 4px;
   transition: all 0.2s ease;
+}
+
+.close:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: red;
 }

@@ -18,10 +18,10 @@ const TaskColumn = ({ columnId, column, onDragOver, onDrop, onDragStart, onRemov
                     column.items.map((item) => (
                         <TaskItem
                             key={item.id}
-                            item={item}
+                            item={item}  // item contains the id 
                             columnId={columnId}
                             onDragStart={onDragStart}
-                            onRemoveTask={onRemoveTask}
+                            onRemoveTask={onRemoveTask}  // this fucntion will receive the taskId
                         />
                     ))
                 )}

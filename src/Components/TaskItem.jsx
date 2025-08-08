@@ -11,7 +11,7 @@ const TaskItem = ({ item, columnId, onDragStart, onRemoveTask }) => {
             <span>{item.content}</span>
             <button
                 className={styles.close}
-                onClick={() => onRemoveTask(columnId, item.id)}
+                onClick={() => onRemoveTask(columnId, item.id)}  //item.id is the taskId
             >
                 x
             </button>

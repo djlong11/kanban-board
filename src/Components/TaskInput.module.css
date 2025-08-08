@@ -31,14 +31,14 @@
   padding: 3px 12px;
   font-weight: bold;
   color: white;
-  background-color: #666;
+  background-color: #777;
   border: none;
   outline: none;
   cursor: pointer;
 }
 
 .select:hover {
-  background-color: #777;
+  background-color: #888;
 }
 
 .button {
